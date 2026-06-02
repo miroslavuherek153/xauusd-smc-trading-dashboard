@@ -1,0 +1,6 @@
+{
+  "name": "XAUUSD SMC Trading Dashboard",
+  "description": "A high-performance trading dashboard for Gold (XAU/USD) with customizable SMC/ICT indicators (MTP SMC Hybrid V7.3), broker execution simulation, and real-time alerts.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
